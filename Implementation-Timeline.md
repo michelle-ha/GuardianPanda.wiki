@@ -1,4 +1,4 @@
-Day 1:Project proposal and basic game setup
+Day 1: Project proposal and basic game setup
 * Finish the project proposal
 * Finalize gameplay and game objectives
 * Download appropriate image sprites and background
