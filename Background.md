@@ -1,0 +1,1 @@
+Guardian Panda is a 2D console game in which a player controls a panda character using keyboard keys. The goal of the game is to protect defenseless automated characters from waves of attacking mobs. The game ends when the panda's health reaches 0 or more than 50 characters are captured by enemies. The game increases in difficulty as the timer runs.
