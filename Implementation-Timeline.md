@@ -24,3 +24,8 @@ Day 5: Finalization
 * Upload to gitHub
 * Make sure there are no bugs
 * Finish any incomplete MVPs
+
+# Future plans
+* Game music
+* Panda "evolves" in image over time
+* Add more enemy characters
